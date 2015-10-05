@@ -3,12 +3,12 @@
 ## TABLE/ENTITY name: SCHOOL  
  
 ### Attributes: 
-*(PrimaryKey)SCHL_ID, 
-+SCHL_NAME, 
-+SCHL_ABBR, 
-+SCHL_STREET_ADDR, 
-+SCHL_CITY, 
-+SCHL_COUNTRY,
-+SCHL_POSTAL_CODE
+*   (PrimaryKey)SCHL_ID, 
++   SCHL_NAME, 
++   SCHL_ABBR, 
++   SCHL_STREET_ADDR, 
++   SCHL_CITY, 
++   SCHL_COUNTRY,
++   SCHL_POSTAL_CODE
 
 *SCHL_NAME, SCHL_CITY - (Unique Constraint)
