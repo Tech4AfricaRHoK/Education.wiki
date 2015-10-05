@@ -1,8 +1,8 @@
-# I'm responsible for creating a school table holding the details of a School (Back-end). . . .
+# I'm responsible for creating a school table holding the details of a School (Back-end). . . .   
 
 ## TABLE/ENTITY name: SCHOOL  
  
-Attributes: 
+### Attributes: 
 *(PrimaryKey)SCHL_ID, 
 +SCHL_NAME, 
 +SCHL_ABBR, 
