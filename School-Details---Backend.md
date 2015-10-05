@@ -11,4 +11,4 @@
 +   SCHL_COUNTRY,
 +   SCHL_POSTAL_CODE
 
-*SCHL_NAME, SCHL_CITY - (Unique Constraint)
+*  SCHL_NAME, SCHL_CITY - (Unique Constraint)
