@@ -1,4 +1,4 @@
-A student must be able to set up a user account with th following information :-1: 
+A student must be able to set up a user account with th following information :-
 
 1. User Name   - unique ,  -required
 1. First Name  -required
