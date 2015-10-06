@@ -4,7 +4,7 @@ The primary mechanism by which we persist and retrieve data in the application i
 | Endpoint | Method | Query Params | Description |
 | -------- | ------ | ------------ | ----------- |
 | `/api/user` | `POST` |     | Create a new user |
-|             | `GET`  | `q` | Full text search for teachers by name |
+|             | `GET`  | `t` | Full text search for teachers by name |
 |             | `PUT`  |     | Update a user profile |
 | `/api/feedback/rating` | `POST` | | Create a new rating for a teaching (from student's perspective) |
 |                        | `GET`  | | List all of the ratings that I've made |
@@ -15,7 +15,7 @@ The primary mechanism by which we persist and retrieve data in the application i
 |                          | `PUT` | | Update an incident I've lodged previously |
 |                          | `DELETE` | `id` | Delete the incident with the given ID |
 | `/api/school` | `POST` | | Create a new school in the system |
-|               | `GET`  | `q` | Full text search for schools by name |
+|               | `GET`  | `q` | Full text search for schools |
 | `/api/login` | `POST` | | Authenticate a user by way of their mobile number and password |
 | `/api/logout` | `GET` | | Logs a user out |
 
@@ -24,7 +24,7 @@ The following schemas are defined for the various RESTful API endpoints describe
 
 | Endpoint | Method | Schema |
 | -------- | ------ | ------ |
-| `/api/user` | `POST` | `{"firstName": "<string>", "surname": "<string>", "mobile": "<string>", "email": "<optional_string>"}`|
+| `/api/user` | `POST` | **Compulsory Common Fields**<br />`name` The person's first name<br />`surname` The person's surname<br />`type` User type (can be `student`, `teacher`, `parent`, `principal`, `admin`)<br /><br />**Fields for `student`**<br />`mobile` The student's mobile number<br />`password` The student's password<br />`email` E-mail address (*optional*)<br /><br />**Fields for `teacher`**<br />Teacher profiles can be created by students, and so are not necessarily linked to a system user until such time that the teacher themselves signs up.<br />`mobile` The teacher's mobile number (*optional*)<br />`password` Password (*optional*)<br />`email` E-mail address (*optional*) |
 TBC...
 
 ## Authentication
